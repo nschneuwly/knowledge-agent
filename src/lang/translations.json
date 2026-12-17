@@ -14,5 +14,21 @@
     "basemap-switcher": {
         "de": "Hintergrundkarte",
         "en": "Basemap"
+    },
+    "show-code": {
+        "de": "Code anzeigen",
+        "en": "Show code"
+    },
+    "knowledge-assistant-heading": {
+        "de": "Knowledge-Assistent",
+        "en": "Knowledge assistant"
+    },
+    "knowledge-assistant-welcome": {
+        "de": "Stelle Fragen zu den Entitäten und Beziehungen im Knowledge Graph.",
+        "en": "Ask questions about the entities and relationships in the knowledge graph."
+    },
+    "knowledge-assistant-prompt": {
+        "de": "Welche Arten von Entitäten und Beziehungen gibt es im Knowledge Graph?",
+        "en": "What types of entities and relationships are in the knowledge graph?"
     }
 }

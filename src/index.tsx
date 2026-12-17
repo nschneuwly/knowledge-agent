@@ -1,4 +1,6 @@
 import { createRoot } from 'react-dom/client'
+import esriConfig from '@arcgis/core/config'
+import '@esri/calcite-components/main.css'
 import App from './App/App'
 import './i18n'
 import axios from 'axios'
@@ -15,6 +17,7 @@ axios.get('config/config.json').then(async (response) => {
     const parsedConfig = ConfigSchema.safeParse(config)
 
     if (parsedConfig.success) {
+        esriConfig.portalUrl = parsedConfig.data.portalUrl
         try {
             await signIn(parsedConfig.data.clientId, parsedConfig.data.portalUrl)
         } catch (_err) {
